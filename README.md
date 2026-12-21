@@ -133,7 +133,7 @@ MIT © BotDigit Inc.
 
 ## Antigravity plugin
 
-This repository is also an Antigravity plugin: `.antigravity-plugin/plugin.json`, `mcp_config.json`, `skills/botdigit/SKILL.md` and `assets/logo.svg`.
+This repository is also an Antigravity plugin: `plugin.json`, `mcp_config.json`, `skills/botdigit/SKILL.md` and `assets/logo.svg`.
 
 ```sh
 agy plugin install https://github.com/botdigit-official/botdigit-mcp-server
