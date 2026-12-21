@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "botdigit": {
+      "url": "https://api.botdigit.com/api/mcp"
+    }
+  }
+}
