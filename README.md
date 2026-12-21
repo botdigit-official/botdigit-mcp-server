@@ -130,3 +130,15 @@ npx @botdigit/mcp-server --test-connection
 ## License
 
 MIT © BotDigit Inc.
+
+## Antigravity plugin
+
+This repository is also an Antigravity plugin: `.antigravity-plugin/plugin.json`, `mcp_config.json`, `skills/botdigit/SKILL.md` and `assets/logo.svg`.
+
+```sh
+agy plugin install https://github.com/botdigit-official/botdigit-mcp-server
+```
+
+The plugin connects to `https://api.botdigit.com/api/mcp`. BotDigit supports OAuth 2.1 with dynamic client registration, so there is no key to paste: open **Plugins > Installed > BotDigit** and choose **Sign in**. To use a second account (personal and work), use **Manage connected accounts** on the same page. Type `/botdigit status`, `/botdigit milestones`, `/botdigit link` or `/botdigit submit` in chat.
+
+Deliverables are submitted only after you approve them in chat. Contracts and payments are confirmed by a person in the BotDigit app.
