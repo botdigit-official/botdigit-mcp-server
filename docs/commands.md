@@ -75,7 +75,7 @@ client starts it; you do not run it by hand.
 | Variable | Required | Meaning |
 |---|---|---|
 | `BOTDIGIT_PAT` | Yes, unless you use another name below | Personal access token. Sent as `Authorization: Bearer …`. |
-| `BOTDIGIT_API_TOKEN` | Alternative to `BOTDIGIT_PAT` | Same token, read when `BOTDIGIT_PAT` is not set. The `.mcp.json` file uses this name. |
+| `BOTDIGIT_API_TOKEN` | Alternative to `BOTDIGIT_PAT` | Same token, read when `BOTDIGIT_PAT` is not set. |
 | `BOTDIGIT_TOKEN` | Alternative | Also read by the package. |
 | `BOTDIGIT_API_URL` | No | Gateway URL. Defaults to `https://api.botdigit.com/api/v1/mcp` in code; the README examples set `https://api.botdigit.com/api/mcp`. |
 | `BOTDIGIT_WORKSPACE_ID` | No | Default workspace UUID, sent on each request as the `x-workspace-id` header. |

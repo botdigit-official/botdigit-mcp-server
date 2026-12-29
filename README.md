@@ -86,10 +86,7 @@ This repository includes a native Claude Code / Cowork plugin bundle.
 - `/draft-proposal` — Analyze client requirements and stage proposal drafts for human review.
 - `/check-contracts` — Monitor active milestones, deliverables, and funded escrow.
 
-Set your token:
-```bash
-export BOTDIGIT_API_TOKEN="bdt_pat_your_token_here"
-```
+No token needed: the plugin connects to the remote server `https://api.botdigit.com/api/mcp`. After installing it, run `/mcp` in Claude Code and choose **botdigit** to sign in in the browser.
 
 
 ---
